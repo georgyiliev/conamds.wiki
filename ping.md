@@ -1,4 +1,4 @@
-# Welcome to the conamds wiki!# 
+ Welcome to the conamds wiki!
 Name
 ping, ping6 - send ICMP ECHO_REQUEST to network hosts
 Synopsis
