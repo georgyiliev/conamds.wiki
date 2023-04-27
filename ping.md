@@ -1,10 +1,9 @@
- Welcome to the conamds wiki!
-Name
-ping, ping6 - send ICMP ECHO_REQUEST to network hosts
+#ping, ping6 - send ICMP ECHO_REQUEST to network hosts
 Synopsis
-
+```
 ping [ -LRUbdfnqrvVaAB] [ -c count] [ -i interval] [ -l preload] [ -p pattern] [ -s packetsize] [ -t ttl] [ -w deadline] [ -F flowlabel] [ -I interface] [ -M hint] [ -Q tos] [ -S sndbuf] [ -T timestamp option] [ -W timeout] [ hop ...] destination
-Description
+```
+##Description
 
 ping uses the ICMP protocol's mandatory ECHO_REQUEST datagram to elicit an ICMP ECHO_RESPONSE from a host or gateway. ECHO_REQUEST datagrams (''pings'') have an IP and ICMP header, followed by a struct timeval and then an arbitrary number of ''pad'' bytes used to fill out the packet.
 Options
