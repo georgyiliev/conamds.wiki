@@ -1,5 +1,5 @@
 
-#ifconfig - configure a network interface
+##ifconfig - configure a network interface
 ##Synopsis
 ifconfig [interface]
 ifconfig interface [aftype] options | address ...
