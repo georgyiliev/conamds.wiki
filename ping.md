@@ -8,14 +8,21 @@ ping [ -LRUbdfnqrvVaAB] [ -c count] [ -i interval] [ -l preload] [ -p pattern] [
 ping uses the ICMP protocol's mandatory ECHO_REQUEST datagram to elicit an ICMP ECHO_RESPONSE from a host or gateway. ECHO_REQUEST datagrams (''pings'') have an IP and ICMP header, followed by a struct timeval and then an arbitrary number of ''pad'' bytes used to fill out the packet.
 <br>
 Options
-
+<br>
 -a 
-    Audible ping. 
+ <br>
+   Audible ping. 
+<br>
 -A
+<br>
     Adaptive ping. Interpacket interval adapts to round-trip time, so that effectively not more than one (or more, if preload is set) unanswered probes present in the network. Minimal interval is 200msec for not super-user. On networks with low rtt this mode is essentially equivalent to flood mode. 
+<br>
 -b
+<br>
     Allow pinging a broadcast address. 
+<br>
 -B
+<br>
     Do not allow ping to change source address of probes. The address is bound to one selected when ping starts. 
 -c count
     Stop after sending count ECHO_REQUEST packets. With deadline option, ping waits for count ECHO_REPLY packets, until the timeout expires. 
