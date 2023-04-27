@@ -1,8 +1,8 @@
 
-ifconfig - configure a network interface
-##Synopsis
-ifconfig [interface]
-ifconfig interface [aftype] options | address ...
+# ifconfig - configure a network interface
+## Synopsis
+# ifconfig [interface]
+# ifconfig interface [aftype] options | address ...
 Note
 
 This program is obsolete! For replacement check ip addr and ip link. For statistics use ip -s link.
